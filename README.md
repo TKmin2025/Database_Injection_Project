@@ -102,3 +102,49 @@ The source code, benchmark results, and supplementary project materials are avai
 
 https://github.com/TKmin2025/Database_Injection_Project
 
+## 8. Dataset Information
+
+### Dataset Source
+
+The healthcare dataset used in this project is a synthetic dataset generated using the Python Faker library. It was designed to imitate the structure and attributes of real-world healthcare records for educational, research, and data analysis purposes.
+
+**Dataset characteristics:**
+- Contains synthetic healthcare records.
+- Does not contain real patient information.
+- Includes patient demographics, medical conditions, admission details, insurance information, billing amounts, medications, and test results.
+- Suitable for database testing, data analysis, and machine learning experiments.
+
+### Main Dataset Attributes
+
+The original dataset contains the following attributes:
+
+| Attribute | Description |
+|---|---|
+| Name | Patient name |
+| Age | Patient age |
+| Gender | Patient gender |
+| Blood Type | Patient blood type |
+| Medical Condition | Primary medical condition |
+| Date of Admission | Patient admission date |
+| Doctor | Responsible doctor |
+| Hospital | Healthcare facility |
+| Insurance Provider | Patient's insurance provider |
+| Billing Amount | Healthcare service billing amount |
+| Room Number | Patient room number |
+| Admission Type | Type of admission |
+| Discharge Date | Patient discharge date |
+| Medication | Prescribed or administered medication |
+| Test Results | Medical test results |
+
+### Dataset Usage in This Project
+
+The dataset is used to populate the MongoDB healthcare database and evaluate NoSQL injection vulnerabilities and security mechanisms.
+
+It provides synthetic healthcare records for testing query operations, input validation, schema validation, access control, and query performance.
+
+### Acknowledgement
+
+The dataset creator acknowledges the use of Python's Faker library to generate synthetic healthcare data and emphasizes that the dataset contains no real patient information.
+
+**Dataset Source:** [Healthcare Dataset – Kaggle](https://www.kaggle.com/datasets/prasad22/healthcare-dataset)
+
