@@ -106,45 +106,45 @@ https://github.com/TKmin2025/Database_Injection_Project
 
 ### Dataset Source
 
-The healthcare dataset used in this project is a synthetic dataset generated using the Python Faker library. It was designed to imitate the structure and attributes of real-world healthcare records for educational, research, and data analysis purposes.
+The dataset used in this project is the **Healthcare Dataset** created by Prasad Patil and published on Kaggle.
 
-**Dataset characteristics:**
-- Contains synthetic healthcare records.
-- Does not contain real patient information.
-- Includes patient demographics, medical conditions, admission details, insurance information, billing amounts, medications, and test results.
-- Suitable for database testing, data analysis, and machine learning experiments.
+Source: https://www.kaggle.com/datasets/prasad22/healthcare-dataset
 
-### Main Dataset Attributes
+According to the dataset description, the data was generated using Python's Faker library to simulate healthcare records for educational, research, and data analysis purposes. It is entirely synthetic and does not contain real patient information.
 
-The original dataset contains the following attributes:
+### Dataset Characteristics
 
-| Attribute | Description |
-|---|---|
-| Name | Patient name |
-| Age | Patient age |
-| Gender | Patient gender |
-| Blood Type | Patient blood type |
-| Medical Condition | Primary medical condition |
-| Date of Admission | Patient admission date |
-| Doctor | Responsible doctor |
-| Hospital | Healthcare facility |
-| Insurance Provider | Patient's insurance provider |
-| Billing Amount | Healthcare service billing amount |
-| Room Number | Patient room number |
-| Admission Type | Type of admission |
-| Discharge Date | Patient discharge date |
-| Medication | Prescribed or administered medication |
-| Test Results | Medical test results |
+- Original records: 55,500
+- Original attributes: 15
+- Duplicate records removed: 534
+- Final records used: 54,966
+
+### Dataset Attributes
+
+The original dataset contains 15 attributes:
+
+1. Name
+2. Age
+3. Gender
+4. Blood Type
+5. Medical Condition
+6. Date of Admission
+7. Doctor
+8. Hospital
+9. Insurance Provider
+10. Billing Amount
+11. Room Number
+12. Admission Type
+13. Discharge Date
+14. Medication
+15. Test Results
 
 ### Dataset Usage in This Project
 
 The dataset is used to populate the MongoDB healthcare database and evaluate NoSQL injection vulnerabilities and security mechanisms.
 
-It provides synthetic healthcare records for testing query operations, input validation, schema validation, access control, and query performance.
+It provides synthetic healthcare records for testing query operations, input validation, MongoDB schema validation, application-level access control, query performance, and scalability.
 
 ### Acknowledgement
 
-The dataset creator acknowledges the use of Python's Faker library to generate synthetic healthcare data and emphasizes that the dataset contains no real patient information.
-
-**Dataset Source:** [Healthcare Dataset – Kaggle](https://www.kaggle.com/datasets/prasad22/healthcare-dataset)
-
+The dataset was created by Prasad Patil using Python's Faker library. The original dataset description states that it contains synthetic data and no real patient information.
