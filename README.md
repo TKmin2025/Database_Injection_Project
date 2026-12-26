@@ -96,6 +96,64 @@ python benchmark.py
 
 The seeding script prepares the healthcare dataset in MongoDB. The test script evaluates the security mechanisms, while the benchmark script measures query performance and scalability.
 
+## Execution Evidence
+
+The terminal screenshots are from running `test.py` and `benchmark.py`. The charts were made from those results.
+
+### Functional test
+
+![Functional test](screenshots/01_functional_test.png)
+
+### NoSQL injection test
+
+![NoSQL injection test](screenshots/02_injection_test.png)
+
+### Schema validation test
+
+![Schema validation test](screenshots/03_schema_validation.png)
+
+### Access control test
+
+![Access control test](screenshots/04_access_control.png)
+
+### Query performance, run 1
+
+![Query performance, run 1](screenshots/05_query_performance_run1.png)
+
+### Query performance, run 2
+
+![Query performance, run 2](screenshots/06_query_performance_run2.png)
+
+### Query performance, run 3
+
+![Query performance, run 3](screenshots/07_query_performance_run3.png)
+
+### Scalability, run 1
+
+![Scalability, run 1](screenshots/08_scalability_run1.png)
+
+### Scalability, run 2
+
+![Scalability, run 2](screenshots/09_scalability_run2.png)
+
+### Scalability, run 3
+
+![Scalability, run 3](screenshots/10_scalability_run3.png)
+
+### Chart: records returned for the injection payload
+
+![Chart: records returned for the injection payload](screenshots/11_chart_injection.png)
+
+### Chart: average query time
+
+![Chart: average query time](screenshots/12_chart_query_time.png)
+
+### Chart: scalability
+
+![Chart: scalability](screenshots/13_chart_scalability.png)
+
+The query time and scalability values in the report are the average of the three runs above. `benchmark_results.csv` holds the most recent run (run 3). Timings vary between machines and runs; record counts should stay the same.
+
 ## 7. Repository
 
 The source code, benchmark results, and supplementary project materials are available in this public GitHub repository:
